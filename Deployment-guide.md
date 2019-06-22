@@ -25,17 +25,17 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
     1. **Supported account types**: Select "Account in this organizational directory only"
     1. Leave the "Redirect URI" field blank for now.
 
-    ![Azure AD app registration page](images/multitenant_app_creation.png)
+    ![Azure AD app registration page](images/app_creation.png)
 
 1. Click on the "Register" button.
 
 1. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID** and the **Directory (tenant) ID**; we will need them later.
 
-    ![Azure AD app overview page](images/multitenant_app_overview.png)
+    ![Azure AD app overview page](images/app_overview.png)
 
 1. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret, and set an expiration time if you wish. Click "Add".
 
-    ![Azure AD app overview page](images/multitenant_app_secret.png)
+    ![Azure AD app overview page](images/app_secret.png)
 
 1. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -48,6 +48,8 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
         * Sites.Read.All
     
     These scopes will give the List Search app the ability to read the same SharePoint lists as the service account user.
+
+    ![Azure AD app API permissions page](images/app_permissions.png)
 
 1. Go back to “App registrations”, then repeat steps 2-4 to create another Azure AD application for the configuration app. We advise appending “Configuration” to the name of this app; for example, “List Search Configuration”.
 
@@ -129,11 +131,17 @@ Remember to do this for **both** the messaging extension and the configuration A
 
 3. The List Search app is initially not able to access SharePoint, until it gets an access token. To begin setting the user, click on the "Set SharePoint user" button.
 
+    ![Set SharePoint user button](images/configapp_setsharepointuser.png)
+
 4. You will be presented with a login prompt. Log in **as the user that List Search will use to access SharePoint**.
 
 5. Click on "Add a new SharePoint list". (The button will be disabled until the SharePoint user is set.)
 
+    ![Add a new SharePoint list button](images/configapp_addnewlist.png)
+
 6. Enter the URL of the SharePoint list that you want to index, then click "Enter". The rest of the input fields on the page will be populated with information from the given SharePoint list.
+
+    ![Entering list URL](images/configapp_enterlisturl.png)
 
 7. Configure the list by selecting:
     * Display name for the list
@@ -141,9 +149,13 @@ Remember to do this for **both** the messaging extension and the configuration A
     * Up to 4 additional columns that will be included inthe result
     * How often the list data should be refreshed
 
+    ![List configuration](images/configapp_listsettings.png)
+
 8. Click on "Submit". The application will fetch the list data and index it. This can take several minutes, especially if the list is large. **Do NOT navigate away from the page.**
 
 9. When it's done indexing the list, the app will navigate back to the home page. You can repeat the process and configure up to 4 other SharePoint lists to search.
+
+    ![Configuration app with added list](images/configapp_addedlist.png)
 
 ## Step 5: Create the Teams app package
 
