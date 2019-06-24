@@ -6,7 +6,6 @@ There are certain issues that can arise that are common to many of the app templ
 ## Problems deploying to Azure
 
 ### 1. Error when attempting to reuse a Microsoft Azure AD application ID for the bot registration
-![Error for appId conflict for bot registration](images/troubleshooting_appId_conflict_bot.png)
 ```
 Bot is not valid. Errors: MsaAppId is already in use.
 ```
