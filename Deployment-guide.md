@@ -103,7 +103,7 @@ At this point you have 4 unique values:
 
 ## Step 3: Finish setting up the configuration app
 
-1.	Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebites.net`. For example, if you chose “contosolistsearch” as the base name, the configuration app will be at `https://contosolistsearch-config.azurewebsites.net`.
+1.	Note the location of the configuration app that you deployed, which is `https://[BaseResourceName]-config.azurewebsites.net`. For example, if you chose “contosolistsearch” as the base name, the configuration app will be at `https://contosolistsearch-config.azurewebsites.net`.
 
 2.	Go back to the “App registrations” page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview. Repeat the steps below for each of the two apps that you created.
 
