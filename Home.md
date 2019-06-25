@@ -9,6 +9,7 @@ To help alleviate this pain, we are happy to bring to you the List Search app te
 * [Solution overview](Solution-overview)
     * [Data stores](Data-stores)
     * [Telemetry](Telemetry)
+    * [Cost estimate](Cost-estimate)
 * Deploying the app
     * [Deployment guide](Deployment-guide)
     * [Troubleshooting](Troubleshooting)
