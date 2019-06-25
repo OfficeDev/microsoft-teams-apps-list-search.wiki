@@ -15,11 +15,13 @@ The Messaging Extension also integrates with Application Insights to gather bot 
 * Client app information: `Locale`, `Platform` 
 
 `KnowledgeBaseRefreshSuccess` event, logged when a knowledge base is refreshed successfully:
+
 | Property          | Description
 | ---               | ---
 | KnowledgeBaseId   | The knowledge base ID
 
 `KnowledgeBaseRefreshSuccess` event, logged when an error occurs while refreshing a knowledge base:
+
 | Property              | Description
 | ---                   | ---
 | KnowledgeBaseId       | The knowledge base ID
