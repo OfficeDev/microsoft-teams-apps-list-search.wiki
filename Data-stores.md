@@ -40,6 +40,8 @@ The **Token** table stores the encrypted token that the application uses to get 
 | Scopes            | The scopes used when the token was acquired
 | UserPrincipalName | The user principal name of the account associated with the token
 
+The access and refresh tokens are encrypted with AES encryption, using a 32-byte key derived from the value in the `TokenEncryptionKey` app service setting. Like all values stored in an Azure Storage Account, the encrypted values are also encrypted at rest.
+
 **IMPORTANT NOTE**: The application makes Graph calls in the context of a designated user (i.e., it uses delegated permissions). This user must have access to all of the SharePoint lists to be searched. Once the list is indexed, all users in the tenant who have access to the List Search app will be able to search the list and see the designated "answer" fields. Thus, List Search is best suited for company-wide data like glossaries, directories, FAQs, and support information.
 
 ### Blob container
