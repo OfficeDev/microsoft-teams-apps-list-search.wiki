@@ -44,8 +44,8 @@ Register two Azure AD applications in your tenant’s directory: one for the mes
     1. Select "Microsoft Graph".
     1. Select "Delegated permissions".
     1. Select the following permissions:
-        * offline_access
-        * Sites.Read.All
+        * `offline_access`
+        * `Sites.Read.All` (in the "Sites" section)
     
     These scopes will give the List Search app the ability to read the same SharePoint lists as the service account user.
 
@@ -107,7 +107,7 @@ At this point you have 4 unique values:
 
 2.	Go back to the “App registrations” page at https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredAppsPreview. Repeat the steps below for each of the two apps that you created.
 
-3.	Under “Manage”, click on “Authentication” to bring up authentication settings.
+3.	Click on the application in the application list. Under “Manage”, click on “Authentication” to bring up authentication settings.
 
 4.	Add a new entry to “Redirect URIs”:
     1. **Type**: Web
@@ -169,7 +169,7 @@ Remember to do this for **both** the messaging extension and the configuration A
 
 1. Change the “botId” placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under “Bot App ID”.
 
-1. In the "validDomains" section, replace the placeholder with your App Service's domain. This is your App Service's URL you copied above **WITHOUT** the "https://" e.g. "contosolistsearch.azurewebsites.net".
+1. In the "validDomains" section, replace the placeholder with your Messaging App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example, if you chose “contosolistsearch” as the base name, change the placeholder to `contosolistsearch.azurewebsites.net`.
 
 1. Create a ZIP package with `manifest.json`, `color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     * Make sure that the 3 files are the *top level* of the ZIP package, with no nested folders.
