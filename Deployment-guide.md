@@ -99,7 +99,7 @@ At this point you have 4 unique values:
 
 1. Click on “Purchase” to start the deployment.
 
-1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal.
+1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for deployment to finish.
 
 ## Step 3: Finish setting up the configuration app
 
