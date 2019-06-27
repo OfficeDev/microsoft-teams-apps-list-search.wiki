@@ -10,7 +10,7 @@ To begin, you will need:
     * Azure search
     * QnAMaker cognitive service
     * Application Insights
-* A copy of the List Search app GitHub repo (https://github.com/officedev/microsoft-teams-listsearch-app)
+* A copy of the List Search app GitHub repo (https://github.com/officedev/microsoft-teams-list-search-app)
 * A service account user that List Search will use to access SharePoint
     * We strongly recommend creating a new user specifically for List Search, and grant that user access to **only** those lists that you want to be searchable with this app.
 
@@ -63,7 +63,7 @@ At this point you have 4 unique values:
 
 1. Click on the "Deploy to Azure" button below.
 
-    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-listsearch-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-list-search-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 

@@ -18,4 +18,4 @@ Either register a new Microsoft Azure AD application or delete the bot registrat
 
 ## Didn't find your problem here?
 
-Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-listsearch-app/issues/new). Thank you!
+Please, report the issue [here](https://github.com/OfficeDev/microsoft-teams-list-search-app/issues/new). Thank you!
