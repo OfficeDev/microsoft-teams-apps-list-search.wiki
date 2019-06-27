@@ -10,7 +10,7 @@ The **List Search** application has main components:
 
 ## QnAMaker
 
-List Search uses QnAMaker to index the SharePoint list data and respond to queries. QnAMaker takes care of stemming and matching close variants.
+List Search uses QnAMaker to index the SharePoint list data and respond to queries. QnAMaker takes care of stemming and matching close variants. As QnAMaker continually updates its matching and ranking algorithms, and List Search automatically gets better.
 
 For more details about QnAMaker, please refer to the [QnAMaker documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/overview/overview).
 
