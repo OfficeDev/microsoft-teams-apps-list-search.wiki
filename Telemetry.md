@@ -10,21 +10,30 @@ The Messaging Extension also integrates with Application Insights to gather bot 
 
 `UserActivity` event:
 * Basic activity info: `ActivityId`, `ActivityType`, `ActivityName`
-* Basic user info: `UserAadObjectId`
+* Basic user info: `UserAadObjectId`, `TenantId`
 * Context of how it was invoked: `ConversationType`, `TeamId`, `SourceName`
 * Client app information: `Locale`, `Platform` 
 
-`KnowledgeBaseRefreshSuccess` event, logged when a knowledge base is refreshed successfully:
+`KnowledgeBaseRefresh` event, logged when a knowledge base is refreshed:
 
 | Property          | Description
 | ---               | ---
 | KnowledgeBaseId   | The knowledge base ID
+| KnowledgeBaseName | The knowledge base name
+| Success           | `True` if the refresh was successful, `False` otherwise
+| LastRefreshDateTime | Timestamp of the last time the knowledge base was successfully refreshed (logged only if `Success` =  `False`)
+| ErrorMessage      | The error message for the failure (logged only if `Success` =  `False`)
 
-`KnowledgeBaseRefreshSuccess` event, logged when an error occurs while refreshing a knowledge base:
+`SearchSessionStarted` event, logged when the user invokes the messaging extension
 
-| Property              | Description
-| ---                   | ---
-| KnowledgeBaseId       | The knowledge base ID
-| LastRefreshDateTime   | The date and time (UTC) when the KB was last refreshed successfully
-| ErrorMessage          | The error message associated with the current refresh attempt
-| CorrelationId         | Correlation GUID that can be used to get the logs for this refresh attempt
+| Property          | Description
+| ---               | ---
+| SessionId         | Unique identifier for this invocation
+
+`SearchResultShared` event, logged when the user selects a result to share as a card
+
+| Property          | Description
+| ---               | ---
+| SessionId         | Unique identifier for this invocation
+| KnowledgeBaseId   | The knowledge base ID
+| ListItemId        | The ID of the SharePoint list item
