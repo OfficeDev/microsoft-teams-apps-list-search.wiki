@@ -14,6 +14,8 @@ To begin, you will need:
 * A service account user that List Search will use to access SharePoint
     * We strongly recommend creating a new user specifically for List Search, and grant that user access to **only** those lists that you want to be searchable with this app.
 
+*Not a pre-requisite, but here is a  of a deployment created by our community member in case you want to follow along: https://www.youtube.com/watch?v=SBqZ3_Dka8c
+
 ## Step 1: Register List Search Microsoft Azure AD application
 
 Register two Azure AD applications in your tenant’s directory: one for the messaging extension, and another for the configuration app.
