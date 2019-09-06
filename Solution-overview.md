@@ -27,5 +27,3 @@ The app exposes an endpoint that triggers a refresh of the knowledge bases, at t
 ## Configuration App
 
 The configuration app is a standard [ASP.NET MVC 5](https://docs.microsoft.com/en-us/aspnet/mvc/mvc5) web app. The configuration app will be used infrequently, so the included ARM template puts it in the same App Service Plan as the messaging extension and QnAMaker search.
-
-The configuration app offers Create/Read/Update/Delete (CRUD) operations on the set of stickers. When the admin is satisfied with the set of stickers to return, she updates the stickers configuration file used by the messaging extension by pressing a button in the web app.
